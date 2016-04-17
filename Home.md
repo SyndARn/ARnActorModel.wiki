@@ -2,3 +2,4 @@ Welcome to the ARnActorModel wiki!
 
 ARnActor is displayed here : [http://syndarn.github.io/ARnActorModel/](http://syndarn.github.io/ARnActorModel/)
 
+[Presentation](https://github.com/SyndARn/ARnActorModel/wiki/ARnActorModel-a-C%23-Actor-Model-library.)
