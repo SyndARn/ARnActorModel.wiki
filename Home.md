@@ -4,4 +4,4 @@ ARnActor is displayed here : [http://syndarn.github.io/ARnActorModel/](http://sy
 
 [Presentation](https://github.com/SyndARn/ARnActorModel/wiki/ARnActorModel-a-C%23-Actor-Model-library.)
 
-[Hello World !](https://github.com/SyndARn/ARnActorModel/wiki/ARnActorModel-Hello-World-!)
+[Hello World !](https://github.com/SyndARn/ARnActorModel/wiki/Hello-World-!-with-actor)
