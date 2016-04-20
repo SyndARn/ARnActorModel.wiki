@@ -1,4 +1,4 @@
-# Hello world ! in ARnActorModel
+#### Hello world ! with actor
 
     class Program
     {
@@ -19,14 +19,14 @@
         }
     }
 
-### class HelloWorld
+#### class HelloWorld
 
 This is an actor, it inherits from BaseActor.
 
-### new Behavior<string>
+#### new Behavior<string>
 
 Our HelloWorld actor implements a behavior : on a message reception, if this message is a string, it will proceed with a Console.WriteLine
 
-### act.SendMessage
+#### act.SendMessage
 
 In the main program, a message ("Hello World !") is sent to this actor
