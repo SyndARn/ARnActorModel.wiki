@@ -1,4 +1,4 @@
-# Using Behaviors in ARnActorModel
+#### Using Behaviors
 
 ####Behaviors
 
