@@ -16,6 +16,10 @@ To change an actor behavior, you could :
 
 Here a small sample of usage for the Become statement ...
 
+    Become(new ActionBehavior());
+
+It means : "this actor will now answer to Action Message".
+
 ##### AddBehavior statement
 
 And here an example for AddBehavior statement ...
