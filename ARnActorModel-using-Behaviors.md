@@ -19,3 +19,10 @@ Here a small sample of usage for the Become statement ...
 ##### AddBehavior statement
 
 And here an example for AddBehavior statement ...
+
+    AddBehavior(new ConsoleBehavior<string>()); 
+    AddBehavior(new ConsoleStringListbehavior()); 
+    AddBehavior(new ConsoleDictionaryBehavior()); 
+    AddBehavior(new ConsoleBehavior<int>()); 
+
+this one comes from the ActorConsole.
