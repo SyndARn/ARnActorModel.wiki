@@ -1,4 +1,4 @@
-***** Predefined Behaviors
+##### Predefined Behaviors
 Here a list of most common behaviors in Actor.Base and Actor.Util :
 ***
 **ForEachBehavior**
