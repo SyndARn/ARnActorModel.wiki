@@ -1,6 +1,6 @@
-**** ARNActorModel
+#### ARNActorModel
 
-***** Using Futures
+##### Using Futures
 
 Playing with actors to achieve concurrency is almost straightforward once you get in the habit of exposing behaviors and sending messages from actors to actors. Difficulties may arise at the point your code need to leave the actor world to get back to the non actor world : typically, you want to display your data on a WPF or a Form or on a WebPage, and this part is not an actor.
 
